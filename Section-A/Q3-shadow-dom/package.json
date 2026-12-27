@@ -1,0 +1,16 @@
+{
+  "name": "frugal-q3-shadow-dom",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "playwright test --reporter=list",
+    "test:headed": "playwright test --reporter=list --headed"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
